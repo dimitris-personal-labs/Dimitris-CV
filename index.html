@@ -328,8 +328,8 @@
     <script src="data/publications.js"></script>
     <script src="data/projects.js"></script>
     <script src="data/profile.js"></script>
-    <script src="data/scholar.js"></script>
-    <script>
+    <!-- Scholar numbers change daily; the ?v= part stops browsers reusing an old copy for more than an hour. -->
+    <script>document.write('<script src="data/scholar.js?v=' + Math.floor(Date.now() / 3600000) + '"><\/script>');</script>    <script>
       // ------------------------------------------------------------------
       // Settings
       // ------------------------------------------------------------------

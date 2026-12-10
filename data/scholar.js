@@ -2,9 +2,9 @@
 // Updated automatically every week; don't edit by hand.
 window.CV_SCHOLAR = {
   "profile": "https://scholar.google.com/citations?user=HO6cbW8AAAAJ",
-  "updated": "2026-12-03",
-  "citations": 149,
-  "citationsRecent": 147,
+  "updated": "2026-12-10",
+  "citations": 150,
+  "citationsRecent": 148,
   "hIndex": 8,
   "hIndexRecent": 8,
   "i10Index": 4,
@@ -25,7 +25,7 @@ window.CV_SCHOLAR = {
     },
     {
       "year": 2025,
-      "count": 43
+      "count": 44
     },
     {
       "year": 2026,
